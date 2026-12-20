@@ -1,6 +1,8 @@
 # Omkar Singh Portfolio
 
-The existing static site (`index.html`) and Vercel serverless functions in `api/` remain available. A React + Vite version is available as a review preview at `/react-preview.html`; the root page and Vercel deployment are unchanged until the React cutover is approved. The React preview uses `public/profile.png` for the portrait and automatically loads all non-fork public repositories from the configured GitHub account.
+**Live portfolio:** [omkarsinghportfolio.vercel.app](https://omkarsinghportfolio.vercel.app)
+
+The production site uses React + Vite, served from the root on Vercel. The original static `index.html` and Vercel serverless functions in `api/` remain in the repository. For local review, the React page is available at `/react-preview.html`; it uses `public/profile.png` and automatically loads all non-fork public repositories from the configured GitHub account.
 
 ## Run the React preview
 
@@ -43,4 +45,4 @@ Set these in Vercel > Project Settings > Environment Variables:
 - `ANTHROPIC_API_KEY`: enables live Ask AI answers; without it, the portfolio FAQ fallback remains available.
 - `GITHUB_TOKEN` (optional): improves reliability of the contribution graph.
 
-Add `omkarsinghportfolio.com` in Vercel > Settings > Domains, then configure the DNS records Vercel provides at the domain registrar. Every deployment to production updates the assigned domains.
+`omkarsinghportfolio.com` is attached in Vercel; configure its DNS records at the domain registrar before using it. Every deployment to production updates the assigned domains.
