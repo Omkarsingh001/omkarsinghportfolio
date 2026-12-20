@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.vercel/
+.tsupgrader/
+.tsupgrader/runtime-validation/node_modules/
+.tsupgrader/runtime-validation/playwright-scripts/
+.vercel

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Omkar Singh | Full Stack Engineer · Java & Spring Boot</title>
+<meta name="description" content="Omkar Singh: Java & Spring Boot full-stack developer. Live GitHub and LeetCode stats, projects and contact.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{color-scheme:light dark;--bg:#f6f7fb;--fg:#12131a;--mut:#5d6072;--card:#fff;--bd:#e2e4ee;--ac:#4f46e5;--ac2:#0891b2;--l0:#ebedf3;--l1:#c7d2fe;--l2:#a5b4fc;--l3:#6366f1;--l4:#4338ca}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#09090d;--fg:#ececf3;--mut:#9b9db0;--card:#12121a;--bd:#23232f;--ac:#818cf8;--ac2:#22d3ee;--l0:#1a1a24;--l1:#2e2f6b;--l2:#4547a8;--l3:#6366f1;--l4:#a5b4fc}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#09090d;--fg:#ececf3;--mut:#9b9db0;--card:#12121a;--bd:#23232f;--ac:#818cf8;--ac2:#22d3ee;--l0:#1a1a24;--l1:#2e2f6b;--l2:#4547a8;--l3:#6366f1;--l4:#a5b4fc}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:env(safe-area-inset-bottom,0px)}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+a{color:inherit}
+nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:calc(12px + env(safe-area-inset-top,0px)) 5vw 12px;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--bd)}
+nav b{font-family:ui-monospace,Menlo,monospace}
+nav .links{display:flex;align-items:center;gap:18px;font-size:14px}
+nav .links a{color:var(--mut);text-decoration:none}nav .links a:hover{color:var(--fg)}
+#theme{background:none;border:1px solid var(--bd);color:var(--fg);border-radius:8px;padding:4px 9px;cursor:pointer;font-size:14px}
+@media(max-width:700px){nav .links a.h{display:none}}
+.wrap{max-width:1040px;margin:0 auto;padding:0 5vw}
+section{padding:56px 0}
+.eyebrow{font:13px ui-monospace,Menlo,monospace;color:var(--ac);letter-spacing:.12em;text-transform:uppercase;margin:0}
+h2{font-size:clamp(1.6rem,4vw,2.2rem);margin:.2em 0 .3em}
+.sub{color:var(--mut);margin:0 0 26px;max-width:640px}
+.cover{height:190px;background:radial-gradient(circle at 20% 20%,color-mix(in srgb,var(--ac) 55%,transparent),transparent 60%),radial-gradient(circle at 80% 60%,color-mix(in srgb,var(--ac2) 50%,transparent),transparent 55%),var(--card);border-bottom:1px solid var(--bd);display:flex;align-items:flex-end;justify-content:center;padding:0 5vw 22px;text-align:center;font:italic 15px Georgia,serif;color:var(--mut)}
+.hero{display:flex;gap:28px;align-items:center;margin-top:-60px;flex-wrap:wrap}
+.avatar{width:128px;height:128px;border-radius:50%;border:4px solid var(--bg);background:linear-gradient(135deg,var(--ac),var(--ac2));display:grid;place-items:center;color:#fff;font-size:2.6rem;font-weight:700;overflow:hidden;flex:none}
+.avatar img{width:100%;height:100%;object-fit:cover}
+h1{font-size:clamp(2rem,6vw,3.2rem);margin:0;line-height:1.1}
+.role{color:var(--mut);margin:6px 0 0}
+.role i{color:var(--ac);font-style:normal;margin:0 6px}
+.bio{max-width:700px;color:var(--mut);font-size:1.05rem;margin:22px 0}
+.btn{display:inline-block;padding:10px 18px;border-radius:10px;border:1px solid var(--bd);background:var(--card);text-decoration:none;font-size:14px;margin:0 8px 8px 0;cursor:pointer;color:var(--fg);font-family:inherit}
+.btn.p{background:var(--ac);border-color:var(--ac);color:#fff}.btn:hover{transform:translateY(-1px)}
+.social a{font-size:14px;color:var(--mut);margin-right:16px}
+.live{display:inline-block;font-size:11px;color:#16a34a;border:1px solid #16a34a55;background:#16a34a14;padding:1px 8px;border-radius:99px;margin-left:8px;vertical-align:middle}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:22px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--ac)}
+.card h3{margin:0 0 4px;font-size:1.1rem}.card p{color:var(--mut);font-size:15px;margin:8px 0}
+.chips span{display:inline-block;font:12px ui-monospace,Menlo,monospace;padding:3px 9px;margin:3px 4px 0 0;border-radius:6px;border:1px solid var(--bd);color:var(--mut)}
+.tagline{font:12px ui-monospace,Menlo,monospace;color:var(--ac)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
+.stats div{background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:10px;text-align:center}
+.stats b{display:block;font-size:1.35rem}.stats span{font-size:12px;color:var(--mut)}
+.bar{height:6px;background:var(--bd);border-radius:9px;overflow:hidden;margin:3px 0 10px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ac),var(--ac2))}
+.row{display:flex;justify-content:space-between;font-size:13px}
+.muted{color:var(--mut);font-size:14px}
+#heat{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,1fr);gap:3px;overflow-x:auto;padding-bottom:6px}
+#heat i{width:11px;height:11px;border-radius:2px;background:var(--l0)}
+#heat i[data-l="1"]{background:var(--l1)}#heat i[data-l="2"]{background:var(--l2)}#heat i[data-l="3"]{background:var(--l3)}#heat i[data-l="4"]{background:var(--l4)}
+.skillgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px;margin-bottom:22px}
+.skill{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px 12px;font-size:14px}
+.skill span.ic{width:26px;height:26px;border-radius:6px;background:#fff;display:grid;place-items:center;flex:none}
+.skill img{width:18px;height:18px}
+h4{margin:22px 0 10px;font-size:.95rem;color:var(--mut);font-weight:600}
+form{display:grid;gap:12px;max-width:560px}
+input,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--fg);font:inherit}
+input:focus,textarea:focus{outline:2px solid var(--ac);outline-offset:1px}
+#log{min-height:70px;max-height:240px;overflow:auto;font-size:15px}#log div{margin:8px 0}#log .u{color:var(--ac)}
+.chip{cursor:pointer;background:none;color:var(--mut);border:1px solid var(--bd);border-radius:99px;padding:5px 12px;margin:4px 6px 0 0;font:13px inherit}
+footer{border-top:1px solid var(--bd);padding:30px 5vw;text-align:center;color:var(--mut);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+footer a{margin:0 10px;text-decoration:none}
+.rev{opacity:0;transform:translateY(14px);transition:.6s}.rev.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+<style>
+:root{--bg:#f4f5f9;--fg:#171928;--mut:#686b7d;--card:#fff;--bd:#e5e6ef;--ac:#6857e8;--ac2:#16a6b8;--l0:#ececf3;--l1:#d7d2ff;--l2:#b8adff;--l3:#8a78f2;--l4:#5e4bd4}
+:root[data-theme="dark"]{--bg:#0b0c14;--fg:#f2f1fa;--mut:#a1a1b4;--card:#131522;--bd:#26283a;--ac:#a69aff;--ac2:#55d5dd;--l0:#1a1b2a;--l1:#34305e;--l2:#4c438b;--l3:#7564d5;--l4:#aa9eff}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0c14;--fg:#f2f1fa;--mut:#a1a1b4;--card:#131522;--bd:#26283a;--ac:#a69aff;--ac2:#55d5dd;--l0:#1a1b2a;--l1:#34305e;--l2:#4c438b;--l3:#7564d5;--l4:#aa9eff}}
+html{scroll-padding-top:82px}
+body{background:radial-gradient(ellipse at 82% 0%,color-mix(in srgb,var(--ac) 9%,transparent),transparent 34rem),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+nav{padding-left:max(5vw,calc((100vw - 1100px)/2));padding-right:max(5vw,calc((100vw - 1100px)/2));border-color:color-mix(in srgb,var(--bd) 76%,transparent);box-shadow:0 6px 24px #12131a08}
+nav b{font-size:15px;letter-spacing:-.04em}
+nav .links{gap:clamp(10px,2vw,22px)}
+#theme{width:36px;height:36px;border-radius:11px;font-size:17px}
+.wrap{max-width:1100px}
+section{padding:76px 0}
+.cover{height:250px;position:relative;overflow:hidden;border:0;background:radial-gradient(ellipse at 20% 30%,#8271ff55,transparent 35%),radial-gradient(ellipse at 78% 70%,#2ed0d455,transparent 32%),linear-gradient(120deg,#17162c,#242044 55%,#111827);color:#e1def8}
+.cover:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0b 1px,transparent 1px),linear-gradient(90deg,#ffffff0b 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(transparent,#000)}
+.cover:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff12;border-radius:50%;right:12%;top:-280px;box-shadow:0 0 0 42px #ffffff08,0 0 0 84px #ffffff05}
+.cover{font-style:normal;letter-spacing:.02em}
+.hero{position:relative;margin-top:-74px;z-index:1;gap:24px;padding:24px 28px;border:1px solid var(--bd);border-radius:24px;background:color-mix(in srgb,var(--card) 94%,transparent);box-shadow:0 22px 65px #15162912;backdrop-filter:blur(16px)}
+.avatar{width:116px;height:116px;border:5px solid var(--card);box-shadow:0 0 0 1px var(--bd),0 10px 24px #1719281c;background:linear-gradient(135deg,#7666ed,#3dbdc7)}
+h1{letter-spacing:-.055em;font-size:clamp(2.2rem,6vw,3.8rem)}
+.role{font-size:1.04rem}
+.bio{margin:24px 0 18px;font-size:1.08rem;line-height:1.8;max-width:760px}
+.btn{border-radius:12px;padding:11px 18px;font-weight:600;transition:transform .18s,border-color .18s,box-shadow .18s}
+.btn.p{box-shadow:0 8px 18px color-mix(in srgb,var(--ac) 25%,transparent)}
+.btn:hover{transform:translateY(-2px);border-color:var(--ac)}
+.social{margin-top:5px}
+.social a{display:inline-block;text-decoration:none;padding:6px 0;margin-right:18px}
+.social a:hover{color:var(--ac)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em}
+h2{letter-spacing:-.045em;font-size:clamp(1.8rem,4vw,2.55rem)}
+.sub{line-height:1.75}
+.grid{gap:18px}
+.card{border-radius:18px;padding:24px;box-shadow:0 10px 30px #12131a08;transition:transform .2s,border-color .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--ac) 55%,var(--bd));box-shadow:0 18px 40px #12131a12}
+.card h3{letter-spacing:-.025em}
+.stats{gap:9px}
+.stats div{border-radius:12px;padding:12px 8px}
+.stats b{letter-spacing:-.04em}
+.live{font-weight:700;letter-spacing:.02em}
+.skill{border-radius:12px;transition:transform .18s,border-color .18s}
+.skill:hover{transform:translateY(-2px);border-color:var(--ac)}
+#ask .card{position:relative;overflow:hidden;padding:clamp(20px,4vw,32px);border-color:color-mix(in srgb,var(--ac) 25%,var(--bd));background:radial-gradient(ellipse at 100% 0%,color-mix(in srgb,var(--ac) 13%,transparent),transparent 24rem),var(--card)}
+.assistant-label{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+.assistant-label span:first-child{font:700 11px ui-monospace,Menlo,monospace;letter-spacing:.12em;color:var(--ac)}
+.assistant-label span:last-child{font-size:12px;color:var(--mut)}
+#log{min-height:84px;max-height:260px;padding:15px 17px;border-radius:14px;background:color-mix(in srgb,var(--bg) 75%,transparent);border:1px solid var(--bd);line-height:1.7}
+#log div{margin:5px 0}
+#log .u{font-weight:650}
+.chip{padding:7px 13px;border-radius:99px;background:var(--card);transition:background .15s,color .15s,border-color .15s}
+.chip:hover{background:var(--ac);border-color:var(--ac);color:#fff}
+.ask-controls{display:flex;gap:10px;margin-top:12px}
+#q{min-width:0;margin:0!important;border-radius:12px}
+#askButton{flex:none;margin:0;padding:10px 18px}
+input,textarea{border-radius:12px}
+footer{margin-top:18px;background:color-mix(in srgb,var(--card) 45%,transparent)}
+@media(max-width:600px){
+ section{padding:58px 0}
+ .cover{height:205px}
+ .hero{margin-top:-55px;padding:18px;gap:18px;border-radius:20px}
+ .avatar{width:88px;height:88px}
+ .bio{font-size:1rem}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .assistant-label{align-items:flex-start;flex-direction:column;gap:4px}
+ .ask-controls{flex-wrap:wrap}
+ #askButton{width:100%}
+}
+@media(prefers-reduced-motion:reduce){.card,.skill,.btn,.chip{transition:none}}
+</style>
+</head>
+<body>
+<nav><b>~/omkar</b><div class="links"><a class="h" href="#analytics">Stats</a><a class="h" href="#projects">Projects</a><a class="h" href="#skills">Skills</a><a class="h" href="#ask">Ask AI</a><a href="#contact">Contact</a><button id="theme" aria-label="Toggle theme">◐</button></div></nav>
+
+<div class="cover" id="quote"></div>
+
+<div class="wrap">
+<header class="hero">
+  <div class="avatar" id="avatar"><img src="/assets/profile.jpg" alt="" onerror="this.remove()"><span id="initial"></span></div>
+  <div><h1 id="name"></h1><p class="role" id="role"></p></div>
+</header>
+<p class="bio" id="bio"></p>
+<a class="btn p" href="#projects">View Projects</a><a class="btn" href="#contact">Contact Me</a>
+<div class="social" id="social"></div>
+
+<section id="analytics" class="rev">
+  <p class="eyebrow">// analytics</p><h2>Coding Activity &amp; Stats</h2>
+  <p class="sub">Pulled live from LeetCode and GitHub. Nothing here is typed by hand.</p>
+  <div class="grid">
+    <div class="card"><h3>LeetCode <span class="live">Live</span></h3><div id="lc" class="muted">Loading stats…</div></div>
+    <div class="card"><h3>GitHub Contributions <span class="live">Live</span></h3><div id="gh" class="muted">Loading contributions…</div></div>
+  </div>
+</section>
+
+<section id="projects" class="rev">
+  <p class="eyebrow">// my work</p><h2>Featured Projects</h2>
+  <div class="grid" id="featured"></div>
+  <h4>Latest on GitHub <span class="live">Auto-synced</span></h4>
+  <div class="grid" id="repos"></div>
+  <p><a class="btn" id="allrepos" target="_blank" rel="noopener">View all projects on GitHub ↗</a></p>
+</section>
+
+<section id="skills" class="rev">
+  <p class="eyebrow">// tech stack</p><h2>Skills &amp; Technologies</h2>
+  <div id="skillbox"></div>
+</section>
+
+<section id="ask" class="rev">
+  <p class="eyebrow">// AI ASSISTANT</p><h2>Curious? Ask away.</h2>
+  <p class="sub">Explore my projects, technical experience, education, or what I’m looking for next.</p>
+  <div class="card"><div class="assistant-label"><span>OMKAR'S PROFILE ASSISTANT</span><span>Answers grounded in my portfolio</span></div><div id="log" aria-live="polite"><div>Hi! I can help you get to know my work. What would you like to know?</div></div><div id="chips"></div>
+  <div class="ask-controls"><input id="q" placeholder="Ask about my projects or experience…" autocomplete="off" aria-label="Ask a question"><button class="btn p" id="askButton" type="button">Ask <span aria-hidden="true">→</span></button></div></div>
+</section>
+
+<section id="contact" class="rev">
+  <p class="eyebrow">// get in touch</p><h2>Contact</h2>
+  <p class="sub">Have an opportunity or a project idea? Send a message and I'll reply soon.</p>
+  <form id="cf">
+    <input name="name" placeholder="Name *" required maxlength="80"><input name="email" type="email" placeholder="Email *" required maxlength="120">
+    <input name="subject" placeholder="Subject *" required maxlength="120"><textarea name="message" rows="5" placeholder="Message *" required maxlength="2000"></textarea>
+    <input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+    <div><button class="btn p" type="submit">Send Message</button><span id="cfmsg" class="muted"></span></div>
+  </form>
+</section>
+</div>
+
+<footer><div id="flinks"></div><p>India · <span id="clock"></span></p><p>© <span id="yr"></span> <span id="fname"></span>. All rights reserved.</p></footer>
+
+<script>
+/* ===== EDIT ONLY THIS BLOCK ===== */
+const CONFIG={
+ name:"Omkar Singh",
+ role:["Full Stack Engineer","Java & Spring Boot","AI/ML Enthusiast"],
+ quote:"“Consistency beats talent when talent doesn't show up.”",
+ bio:"Computer Science student at Chandigarh University focused on Java, Spring Boot, React and relational databases. I build full-stack apps with secure REST APIs, versioned schemas and LLM-powered features.",
+ email:"omkarsingh52719@gmail.com",
+ github:"Omkarsingh001",
+ leetcode:"YOUR_LEETCODE_USERNAME",   // <- put your LeetCode username here
+ linkedin:"https://linkedin.com/in/omkar-singh",
+ projects:[
+  {title:"HireForge AI",repo:"HireForge-AI",live:"",year:2026,desc:"AI interview-prep platform: reads a résumé and job description to produce match scores, tailored questions and skill-gap roadmaps. JWT auth with HTTP-only cookies and token blacklisting, Puppeteer PDF export.",stack:["React","Node.js","Express","MongoDB","JWT","Gemini API"]},
+  {title:"CineBook",repo:"CineBook",live:"",year:2026,desc:"Movie ticket booking system with a Spring Boot REST backend, Flyway-versioned MySQL schema, Razorpay test-mode payments and Docker Compose.",stack:["Spring Boot","React (Vite)","MySQL","Flyway","Docker","Razorpay"]}
+ ],
+ skills:{
+  "Languages":[["Java","java"],["C","c"],["C++","cplusplus"],["Python","python"],["JavaScript","javascript"]],
+  "Frameworks & Libraries":[["Spring Boot","spring"],["React","react"],["Node.js","nodejs"]],
+  "Databases":[["MySQL","mysql"],["MongoDB","mongodb"]],
+  "Tools & DevOps":[["Docker","docker"],["Git","git"],["Postman","postman"],["Vercel","vercel"]]
+ }
+};
+/* ================================= */
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const C=CONFIG,GH=C.github,LC=C.leetcode,hasLC=LC&&!/YOUR_/.test(LC);
+
+/* static content */
+document.title=C.name+" | "+C.role.slice(0,2).join(" · ");
+$("name").textContent=C.name;$("initial").textContent=C.name[0];$("fname").textContent=C.name.toUpperCase();
+$("role").innerHTML=C.role.map(esc).join("<i>•</i>");$("bio").textContent=C.bio;$("quote").textContent=C.quote;
+$("yr").textContent=new Date().getFullYear();
+const links=[["GitHub","https://github.com/"+GH],["LinkedIn",C.linkedin],...(hasLC?[["LeetCode","https://leetcode.com/u/"+LC]]:[]),["Email","mailto:"+C.email]];
+$("social").innerHTML="Find me on — "+links.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`).join("");
+$("flinks").innerHTML=links.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`).join("");
+$("allrepos").href="https://github.com/"+GH+"?tab=repositories";
+$("skillbox").innerHTML=Object.entries(C.skills).map(([g,l])=>`<h4>${esc(g)}</h4><div class="skillgrid">${l.map(([n,i])=>`<div class="skill"><span class="ic"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${i}/${i}-original.svg" alt="" loading="lazy" onerror="this.parentNode.remove()"></span>${esc(n)}</div>`).join("")}</div>`).join("");
+
+/* theme + clock */
+$("theme").onclick=()=>{const r=document.documentElement,d=(r.dataset.theme||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light"))==="dark";r.dataset.theme=d?"light":"dark"};
+const tick=()=>{$("clock").textContent=new Date().toLocaleString("en-IN",{timeZone:"Asia/Kolkata",hour:"2-digit",minute:"2-digit",second:"2-digit",day:"numeric",month:"long",year:"numeric"})};tick();setInterval(tick,1000);
+
+/* featured projects (static text + live repo metadata) */
+const repoCache={};
+function drawFeatured(){$("featured").innerHTML=C.projects.map((p,i)=>{const r=repoCache[p.repo.toLowerCase()];
+ const url=r?r.html_url:"https://github.com/"+GH+"/"+p.repo;
+ return `<div class="card"><div class="tagline">Featured · ${esc(p.year)}${r&&r.stargazers_count?` · ★ ${r.stargazers_count}`:""}${r?` · updated ${new Date(r.pushed_at).toLocaleDateString("en-IN",{month:"short",year:"numeric"})}`:""}</div>
+ <h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p><div class="chips">${p.stack.map(s=>`<span>${esc(s)}</span>`).join("")}</div>
+ <p style="margin-bottom:0"><a href="${esc(url)}" target="_blank" rel="noopener">GitHub ↗</a>${p.live?` &nbsp; <a href="${esc(p.live)}" target="_blank" rel="noopener">Live demo ↗</a>`:""}</p></div>`}).join("")}
+drawFeatured();
+(async()=>{try{const r=await fetch(`https://api.github.com/users/${GH}/repos?sort=pushed&per_page=30`);if(!r.ok)throw 0;
+ const all=(await r.json()).filter(x=>!x.fork);all.forEach(x=>repoCache[x.name.toLowerCase()]=x);drawFeatured();
+ const feat=new Set(C.projects.map(p=>p.repo.toLowerCase()));
+ $("repos").innerHTML=all.filter(x=>!feat.has(x.name.toLowerCase())).slice(0,6).map(x=>`<a class="card" style="text-decoration:none" href="${esc(x.html_url)}" target="_blank" rel="noopener"><h3 class="mono" style="font-size:1rem">${esc(x.name)}</h3><p>${esc(x.description)||"No description yet"}</p><div class="chips">${x.language?`<span>${esc(x.language)}</span>`:""}${x.stargazers_count?`<span>★ ${x.stargazers_count}</span>`:""}</div></a>`).join("")||'<p class="muted">More projects coming soon.</p>';
+}catch(e){$("repos").innerHTML='<p class="muted">GitHub feed unavailable right now.</p>'}})();
+
+/* LeetCode */
+(async()=>{const box=$("lc");
+ if(!hasLC){box.textContent="Set your LeetCode username in CONFIG to show live stats.";return}
+ try{const r=await fetch("/api/leetcode?user="+encodeURIComponent(LC));if(!r.ok)throw 0;const d=await r.json();
+  const row=(k,a,t)=>`<div class="row"><span>${k}</span><span>${a}${t?" / "+t:""}</span></div><div class="bar"><i style="width:${t?a/t*100:0}%"></i></div>`;
+  box.innerHTML=`<div class="stats"><div><b>${d.solved}</b><span>Solved</span></div><div><b>${d.ranking?d.ranking.toLocaleString("en-IN"):"–"}</b><span>Rank</span></div><div><b>${d.contests||0}</b><span>Contests</span></div><div><b>${d.rating?Math.round(d.rating):"–"}</b><span>Rating</span></div></div>`+
+   row("Easy",d.easy,d.totalEasy)+row("Medium",d.medium,d.totalMedium)+row("Hard",d.hard,d.totalHard)+
+   (d.recent&&d.recent.length?`<div class="muted" style="margin-top:8px">Recently solved: ${d.recent.map(x=>`<a href="https://leetcode.com/problems/${esc(x.slug)}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join(", ")}</div>`:"")+
+   `<p style="margin:12px 0 0"><a href="https://leetcode.com/u/${esc(LC)}" target="_blank" rel="noopener">View profile →</a></p>`;
+ }catch(e){box.textContent="LeetCode stats are unavailable right now."}})();
+
+/* GitHub contributions */
+(async()=>{const box=$("gh");
+ try{const r=await fetch("/api/github?user="+encodeURIComponent(GH));if(!r.ok)throw 0;const d=await r.json();
+  const first=new Date(d.days[0].date+"T00:00:00Z").getUTCDay();
+  box.innerHTML=`<div class="stats" style="grid-template-columns:repeat(3,1fr)"><div><b>${d.total}</b><span>Past year</span></div><div><b>${d.best}</b><span>Best day</span></div><div><b>${d.streak}</b><span>Current streak</span></div></div><div id="heat">${"<i style='visibility:hidden'></i>".repeat(first)}${d.days.map(x=>`<i data-l="${x.level}" title="${x.count} on ${x.date}"></i>`).join("")}</div><p style="margin:10px 0 0"><a href="https://github.com/${esc(GH)}" target="_blank" rel="noopener">View profile →</a></p>`;
+  $("heat").scrollLeft=1e5;
+ }catch(e){box.textContent="Contribution data is unavailable right now."}})();
+
+/* contact form */
+$("cf").addEventListener("submit",async e=>{e.preventDefault();const m=$("cfmsg"),f=e.target,b=Object.fromEntries(new FormData(f));m.textContent=" Sending…";
+ try{const r=await fetch("/api/contact",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b)});if(!r.ok)throw 0;m.textContent=" Sent. Thank you!";f.reset()}
+ catch(_){m.innerHTML=` Couldn't send. <a href="mailto:${esc(C.email)}?subject=${encodeURIComponent(b.subject||"Hello")}&body=${encodeURIComponent(b.message||"")}">Email me directly</a>.`}});
+
+/* Q&A */
+const KB=[[/project|built|work/,"Omkar built HireForge AI (Gemini-powered interview prep, JWT auth, PDF export) and CineBook (Spring Boot, MySQL, Docker, Razorpay)."],[/skill|tech|stack|java|spring|backend|sql/,"Core stack: Java, Spring Boot, REST APIs, JPA/Hibernate, MySQL, React, Docker and Git."],[/educat|college|univers|cgpa|degree/,"B.E. in Computer Science at Chandigarh University (2024–present), CGPA 7.73, 40% merit scholarship."],[/hire|job|role|avail|contact|email/,"Open to Software Engineer roles. Email: "+C.email]];
+const log=$("log"),q=$("q");
+async function ask(t){t=t.trim().slice(0,300);if(!t)return;log.insertAdjacentHTML("beforeend",`<div class="u">› ${esc(t)}</div>`);q.value="";let out=null;
+ try{const r=await fetch("/api/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:t})});if(r.ok)out=(await r.json()).answer}catch(e){}
+ if(!out){const m=KB.find(([re])=>re.test(t.toLowerCase()));out=m?m[1]:"I can answer questions about projects, skills, education or availability."}
+ log.insertAdjacentHTML("beforeend",`<div>${esc(out)}</div>`);log.scrollTop=log.scrollHeight}
+q.addEventListener("keydown",e=>{if(e.key==="Enter")ask(q.value)});
+$("askButton").addEventListener("click",()=>ask(q.value));
+$("chips").innerHTML=["What has he built?","Tech stack?","Education","Is he available?"].map(s=>`<button class="chip">${s}</button>`).join("");
+$("chips").addEventListener("click",e=>{if(e.target.classList.contains("chip"))ask(e.target.textContent)});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add("in")),{threshold:.08});
+document.querySelectorAll(".rev").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
