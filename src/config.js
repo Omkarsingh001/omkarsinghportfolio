@@ -5,7 +5,7 @@ const CONFIG = {
   bio: "Computer Science student at Chandigarh University focused on Java, Spring Boot, React and relational databases. I build full-stack apps with secure REST APIs, versioned schemas and LLM-powered features.",
   email: "omkarsingh52719@gmail.com",
   github: "Omkarsingh001",
-  leetcode: "YOUR_LEETCODE_USERNAME",
+  leetcode: "Omkarsingh001",
   linkedin: "https://linkedin.com/in/omkar-singh",
   projects: [
     {

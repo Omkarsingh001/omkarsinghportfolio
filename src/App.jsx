@@ -87,6 +87,7 @@ function Navigation({ dark, onToggleTheme }) {
 function Hero() {
   const socialLinks = [
     { label: "GitHub", url: `https://github.com/${CONFIG.github}`, external: true },
+    ...(hasLeetCode ? [{ label: "LeetCode", url: `https://leetcode.com/u/${CONFIG.leetcode}`, external: true }] : []),
     { label: "LinkedIn", url: CONFIG.linkedin, external: true },
     { label: "Email", url: `mailto:${CONFIG.email}`, external: false },
   ];
@@ -469,6 +470,7 @@ export default function App() {
   const otherRepositories = repositories.filter((repo) => !featuredNames.has(repo.name.toLowerCase()));
   const socialLinks = [
     ["GitHub", `https://github.com/${CONFIG.github}`],
+    ...(hasLeetCode ? [["LeetCode", `https://leetcode.com/u/${CONFIG.leetcode}`]] : []),
     ["LinkedIn", CONFIG.linkedin],
     ["Email", `mailto:${CONFIG.email}`],
   ];
